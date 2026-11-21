@@ -1,0 +1,10 @@
+*.csv
+*.pkl
+.DS_Store
+.ipynb_checkpoints
+*.parquet
+*.pth
+*.json
+*.arrow
+*pycache*
+data/MNIST/*
